@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "采购系统抓取助手",
+  "version": "1.0",
+  "description": "半自动化京东商品数据提取，并同步至云端。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.jd.com/*",
+    "http://121.43.77.214/*" 
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "点击打开工作台"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://item.jd.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["*://*.jd.com/*"]
+    }
+  ]
+}

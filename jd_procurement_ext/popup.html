@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>寻源工作台</title>
+    <style>
+        body { width: 320px; padding: 15px; font-family: sans-serif; background: #f8f9fa; margin: 0; }
+        h3 { margin-top: 0; color: #e4393c; text-align: center; }
+        .task-card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 15px; }
+        .task-title { font-weight: bold; color: #333; font-size: 16px; margin-bottom: 8px; }
+        .task-specs { font-size: 12px; color: #666; line-height: 1.5; background: #f4f4f4; padding: 8px; border-radius: 4px;}
+        button { width: 100%; padding: 10px; margin-bottom: 10px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+        #getTaskBtn { background-color: #fca311; color: white; }
+        #getTaskBtn:hover { background-color: #e3930e; }
+        #extractBtn { background-color: #0052cc; color: white; display: none; }
+        #extractBtn:hover { background-color: #0043a6; }
+        #status { font-size: 12px; color: #666; text-align: center; }
+    </style>
+</head>
+<body>
+    <h3>🛒 云端寻源工作台</h3>
+    
+    <button id="getTaskBtn">🚀 获取云端新任务</button>
+    
+    <div id="taskArea" class="task-card" style="display:none;">
+        <div id="taskName" class="task-title">商品名称</div>
+        <div id="taskSpecs" class="task-specs">规格参数</div>
+    </div>
+
+    <button id="extractBtn">⚡ 提取当前页面并交单</button>
+    
+    <div id="status">请点击获取任务开始工作</div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
